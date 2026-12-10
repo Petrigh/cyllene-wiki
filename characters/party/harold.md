@@ -4,10 +4,11 @@ parent: The Party
 summary: Monje de principios cuestionables 👹
 grand_parent: Factions
 type: pc
+race: Halfling
 class: Monje
 player: Judit
 faction: The Party
-location: Verna
+origin: Faros de las Montañas Ardientes
 status: Vivo
 ---
 
