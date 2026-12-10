@@ -4,9 +4,11 @@ parent: The Party
 summary: Ex-Paladin de Carnahan
 grand_parent: Factions
 type: pc
+race: Humano
 class: Paladin
 player: Tom
 faction: The Party
+origin: Greenhills
 status: Vivo
 ---
 
